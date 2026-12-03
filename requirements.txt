@@ -1,0 +1,10 @@
+torch
+torch-geometric
+pennylane
+scikit-learn
+pandas
+numpy
+streamlit
+matplotlib
+rdkit
+plotly
