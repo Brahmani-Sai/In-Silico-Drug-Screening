@@ -103,8 +103,10 @@ The proposed framework follows these stages:
 The framework processes molecular structures through graph construction, feature extraction, graph learning, prediction, and model evaluation.
 
 ### Overall Workflow
+![Overall System Architecture](assets/architecture.png)
 
-![System Architecture](assets/architecture.png)
+*Figure: Overall architecture of the molecular graph-based screening framework.*
+
 
 ## Dataset
 
